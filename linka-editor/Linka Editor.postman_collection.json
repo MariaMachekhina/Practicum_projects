@@ -1747,7 +1747,7 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                  "raw": "https://example.com/REDACTED_TRACKING_LINK",
                   "protocol": "https",
                   "host": [
                     "bbhdihdb",
@@ -1771,7 +1771,7 @@
                     "method": "GET",
                     "header": [],
                     "url": {
-                      "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                      "raw": "https://example.com/REDACTED_TRACKING_LINK",
                       "protocol": "https",
                       "host": [
                         "bbhdihdb",
@@ -2999,7 +2999,7 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                  "raw": "https://example.com/REDACTED_TRACKING_LINK",
                   "protocol": "https",
                   "host": [
                     "bbhdihdb",
@@ -3023,7 +3023,7 @@
                     "method": "GET",
                     "header": [],
                     "url": {
-                      "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                      "raw": "https://example.com/REDACTED_TRACKING_LINK",
                       "protocol": "https",
                       "host": [
                         "bbhdihdb",
@@ -4806,7 +4806,7 @@
                 ],
                 "body": {
                   "mode": "raw",
-                  "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<verify>\r\n  <token>VGAyhjcFC8hZfArtvVEjJ0PVYtC5_uaZOGzayQnrZdc</token>\r\n</verify>",
+                  "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<verify>\r\n  <token>REDACTED</token>\r\n</verify>",
                   "options": {
                     "raw": {
                       "language": "xml"
@@ -4842,7 +4842,7 @@
                     ],
                     "body": {
                       "mode": "raw",
-                      "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<verify>\r\n  <token>VGAyhjcFC8hZfArtvVEjJ0PVYtC5_uaZOGzayQnrZdc</token>\r\n</verify>",
+                      "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<verify>\r\n  <token>REDACTED</token>\r\n</verify>",
                       "options": {
                         "raw": {
                           "language": "xml"
@@ -4925,7 +4925,7 @@
                 "method": "GET",
                 "header": [],
                 "url": {
-                  "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                  "raw": "https://example.com/REDACTED_TRACKING_LINK",
                   "protocol": "https",
                   "host": [
                     "bbhdihdb",
@@ -4949,7 +4949,7 @@
                     "method": "GET",
                     "header": [],
                     "url": {
-                      "raw": "https://bbhdihdb.r.bh.d.sendibt3.com/tr/cl/94bemGWUtK3Sc2RWRe3v5JDrYwlBcqDxyTwbeDGKOUdgkVkMt_myKnpW2g1y0SyPd_1_XZWQ4U2z7qxk6F_VlKV010PlNOhVOjfwq3Qsd1JbVkGtPZXmWMfhZl6RtZzo2_wlARA6AXJP-6D80KzZoNBDTO2j7IEaYswIkMSgpXA_hIaBn8rCWgXyCr-ivHeJVP7P3NxCoIGPkNGeZT9pnU4OthIG12Q_650ELCA-UKcRqHArP663ele7bSWaR47W2oCW7NTF49qVKKDOf0PbLAC5oCPeVu4fMVOiiV7nVxu_YasXs1nubbylO8pMA23EFaRE0d7EOgHMOKKBUDEHCrM5f8mq7YmXcILn9EpbxW5DM2YHNg",
+                      "raw": "https://example.com/REDACTED_TRACKING_LINK",
                       "protocol": "https",
                       "host": [
                         "bbhdihdb",
